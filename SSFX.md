@@ -7,28 +7,20 @@ SSFX (SSF Extractor) is a tool used to extract and create SSF archives (or SEC, 
 char header[4];
 char pad[12];
 int  files;
-char _pad[8];
+char pad[8];
 
-struct filesStruct{
 for (i = 0; i < files; i++)
 {
-  struct file{
    int filetype;
    int offset;
    int size;
    int pad;
-  }entry;
-
-
 }
-}block;
 
-struct names{
 for (i =0 ; i <files; i++)
 {
    string name;
 }
-} block;
 
 
  ```
