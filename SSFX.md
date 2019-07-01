@@ -24,6 +24,6 @@ for (i =0 ; i <files; i++)
 
 
  ```
-### Usage (to be changed in a update)
+### Usage 
 
-``` ssfx <mode> <input> <optional_table> <pad> ```
+Execute ssfx without any params to get usage.
