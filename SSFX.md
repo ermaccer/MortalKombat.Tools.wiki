@@ -34,12 +34,4 @@ for (i =0 ; i <files; i++)
  ```
 ### Usage (to be changed in a update)
 
-```ssfx <mode> <input> <optional_table> <pad> ```
-
-<mode> - extract or create
-
-<input> - pass file when mode is extract, folder when mode is create
-
-<optional_table> - pass the .txt generated from extract command when mode is create
-
-<pad> - small or big, use small for archives in .ssf and use big for main .ssf archives
+``` ssfx <mode> <input> <optional_table> <pad> ```
